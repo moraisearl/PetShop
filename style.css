@@ -1,0 +1,495 @@
+* {
+    font-size: 16px;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #ddd;
+    width: 100%;
+    height: auto;
+}
+
+.topo {
+    width: 80%;
+    height: auto;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: fit-content;
+    height: auto;
+}
+
+.logo img {
+    height: 100px;
+}
+
+nav {
+    width: fit-content;
+    height: auto;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    border-left: solid 2px #333;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+nav ul li:first-child {
+    border-left: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+}
+
+nav ul li a:hover {
+    opacity: 0.7;
+}
+
+.banner {
+    width: 100;
+    height: 600px;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.servicos {
+    width: 95%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    margin: 40px auto;
+    padding: 0px;
+}
+
+.item-servicos {
+    width: 22%;
+    height: auto;
+}
+
+.item-servicos img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.item-servicos h2 {
+    background-color: #000000;
+    color: #ffffff;
+    margin: 0;
+    text-align: center;
+    margin-top: -5px;
+    padding: 5px 0;
+    font-size: 1.4rem;
+}
+
+.publicidade {
+    width: 100%;
+    background-color: #ddd;
+    padding: 20px 0;
+}
+
+.publicidade h1 {
+    text-align: center;
+    font-size: 40px;
+    text-transform: uppercase;
+}
+
+/* ###################Cliente############################# */
+
+.cliente {
+    width: 95%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+    padding: 0px;
+}
+
+.conteudo-cliente {
+    width: 70%;
+    height: auto;
+}
+
+.conteudo-cliente h1 {
+    font-size: 1.4rem;
+}
+
+.conteudo-cliente p {
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+}
+
+.foto-cachorro {
+    width: 30%;
+    height: auto;
+}
+
+.foto-cachorro img {
+    width: 100%;
+}
+
+/* ########################## ATENDIMENTO ################ */
+
+.atendimento {
+    width: 95%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+    padding: 0px;
+}
+
+.foto-atendimento,
+.atendimento-conteudo {
+    width: 50%;
+    height: auto;
+}
+
+.foto-atendimento img {
+    width: 100%;
+}
+
+.atendimento-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(191, 212, 3);
+}
+
+.atendimento h1 {
+    font-size: 3rem;
+}
+
+.atendimento h2 {
+    font-size: 2.5rem;
+}
+
+/* ########################## FALE CONOSCO ################ */
+.fale-conosco {
+    background-color: #333;
+    color: #fff;
+    width: 100%;
+    height: auto;
+    padding: 40px 0;
+    display: flex;
+}
+
+.formulario,
+.contato {
+    width: 50%;
+    height: auto;
+    padding: 0 40px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px 10px;
+    color: #555;
+    font-size: 1.2rem;
+
+}
+
+.formulario textarea {
+    resize: none;
+    height: 150px;
+}
+
+.formulario input[type=submit] {
+    width: fit-content;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 5px 20px;
+    float: right;
+    cursor: pointer;
+
+}
+
+.formulario input[type=submit]:hover {
+    background-color: #fff;
+    color: #000000;
+
+}
+
+.linha {
+    margin: 8px 0;
+    font-size: 1.5rem;
+}
+
+.linha i {
+    font-size: 1.5rem;
+}
+
+.icone i {
+    font-size: 2.5rem;
+}
+
+.mapa {
+    width: 100%;
+    height: auto;
+}
+
+.rodape {
+    width: 100%;
+    height: auto;
+    padding: 30px 0;
+    background-color: #ddd;
+    margin-top: -5px;
+}
+
+.rodape p {
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+/* ############################# BANHO E TOSA ########################## */
+
+.titulo {
+    width: 100%;
+    height: auto;
+
+
+
+}
+
+.titulo h1 {
+    width: 30%;
+    background-color: #000000;
+    padding: 20px 0 10px 50px;
+    color: #fff;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    border-radius: 0 40px 40px 0;
+    margin: 50px 0;
+}
+
+.banho {
+    width: 75%;
+    height: auto;
+    display: flex;
+    margin: 40px auto;
+
+}
+
+.img-banho {
+    width: 50%;
+    height: auto;
+
+
+}
+
+.img-banho img {
+    width: 100%;
+
+}
+
+.texto-banho {
+
+    padding: 30px 50px;
+    flex-direction: column;
+}
+
+.texto-banho p {
+    width: 75%;
+    height: auto;
+    display: flex;
+    margin: 40px auto;
+}
+
+.butao {
+
+    background-color: #000000;
+    color: #ffffff;
+    padding: 5px 20px;
+    cursor: pointer;
+    border-radius: 10px;
+
+}
+
+.butao:hover {
+    background-color: #fff;
+    color: #000000;
+
+}
+
+.pet-care h1 {
+    text-align: center;
+    font-size: 50px;
+    text-transform: uppercase;
+    padding: 20px;
+    margin: 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.pet-care {
+    width: 90%;
+    padding: 0;
+    background-color: #9aa398;
+    padding: 20px 0;
+    margin: 0 auto;
+}
+
+.cachorro-vacina img {
+    margin-left: 74%;
+}
+
+.cachorro-vacina p {
+    padding: 30px 50px;
+    margin: 40px;
+    margin-bottom: 15px;
+    width: 50%;
+
+
+}
+
+.botao-vacina {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px 40px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.botao-vacina:hover {
+    background-color: #fff;
+    color: #000000;
+}
+
+/* ########################adestramento######################### */
+.banner-adestramento {
+    width: 100;
+
+
+}
+
+.banner-adestramento img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.texto-adestramento p {
+    padding: 20px 40px;
+    flex-direction: column
+}
+
+
+
+
+/* GALERIA */
+.galeria {
+    text-align: center;
+    padding: 40px 0;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.galeria p {
+    color: #333;
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+.imagens-galeria {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.imagens-galeria img {
+    width: 190px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: transform 0.3s;
+}
+
+.imagens-galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* FAQ */
+.faq {
+    background-color: #f4f4f4;
+    max-width: 86%;
+    margin: 30px auto;
+   
+}
+
+.faq h2 {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    font-size: 22px;
+    text-transform: uppercase;
+}
+
+.pergunta {
+    border: 1px solid #ccc;
+    margin: 5px 0;
+    background-color: white;
+    
+}
+
+.faq-titulo {
+    width: 100%;
+    text-align: left;
+    background-color: #f0f0f0;
+    border: none;
+    font-size: 16px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.faq-titulo:hover {
+    background-color: #e0e0e0;
+}
+
+.faq-conteudo {
+    display: block;
+    padding: 10px 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* ################################# HOTEL RESORT ########################################### */
+.texto-hotel, .fotos {
+    width: 80%;
+    height: auto;
+    margin: 40px auto
+}
+
+.fotos img {
+    width: 23%;
+    cursor: pointer;
+  
+    
+}
